@@ -824,8 +824,8 @@
           <span class="once">once, yours forever</span>
         </div>
         <p class="compare">No subscription. Trucking software runs <b>$49 a month or more</b> — <b>$588 a year</b>, every year, for a spreadsheet you rent.</p>
-        <a class="btn btn-primary" id="buyBtn" href="#" data-pending aria-describedby="buyFine">Get the pack — $39</a>
-        <p class="fine" id="buyFine">Instant download · Excel + 3 PDFs · 30-day refund<br>Gumroad checkout link is set at launch.</p>
+        <a class="btn btn-primary" id="buyBtn" href="https://sololedger2026.gumroad.com/l/owner-operator-pack-2026" target="_blank" rel="noopener" aria-describedby="buyFine">Get the pack — $39</a>
+        <p class="fine" id="buyFine">Instant download · Excel + 3 PDFs · 30-day refund<br>Secure checkout on Gumroad — $39, one time.</p>
       </div>
     </section>
   </div>
@@ -1138,9 +1138,9 @@
   }
 
   $("buyBtn").addEventListener("click", function (e) {
-    if (this.getAttribute("href") === "#") {
+    if (!this.getAttribute("href") || this.getAttribute("href") === "#") {
       e.preventDefault();
-      $("buyFine").textContent = "Checkout opens at launch — the pack files are finished and the button is one link away.";
+      $("buyFine").textContent = "Checkout is temporarily unavailable — please try again in a moment.";
     }
   });
 
