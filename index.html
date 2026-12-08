@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owner-Operator Load Profit &amp; Deadhead Calculator (2026) | SoloHaul</title>
+<meta name="description" content="Owner-operator load profit &amp; deadhead calculator: net profit per load, effective $/mile with empty miles, break-even rate and walk-away floor, plus a 2026 trucking per diem tax estimator and IFTA mileage tracker. Free, no sign-up.">
+<link rel="canonical" href="https://marketer0518-svg.github.io/solohaul/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#14181c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314181c'/%3E%3Cpath d='M5 21h15v-8H9l-4 4v4z' fill='none' stroke='%23f0a01e' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M20 13h4l3 4v4h-7' fill='none' stroke='%23f0a01e' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='11' cy='22.5' r='2.2' fill='%23f0a01e'/%3E%3Ccircle cx='23' cy='22.5' r='2.2' fill='%23f0a01e'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoloHaul">
+<meta property="og:title" content="Owner-Operator Load Profit &amp; Deadhead Calculator (2026)">
+<meta property="og:description" content="A $2,600 load is $0.75 a mile after fuel, maintenance, fixed cost and fees. See net profit per load, your break-even rate, the rate to ask for — and the exact words to send the broker.">
+<meta property="og:url" content="https://marketer0518-svg.github.io/solohaul/">
+<meta property="og:image" content="https://marketer0518-svg.github.io/solohaul/img/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Owner-Operator Load Profit &amp; Deadhead Calculator (2026) — SoloHaul">
+<meta name="twitter:description" content="Net profit per load, effective $/mile with deadhead, break-even rate, walk-away floor, and a copy-ready broker counter-offer. Free, no sign-up.">
+<meta name="twitter:image" content="https://marketer0518-svg.github.io/solohaul/img/og-1200x630.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SoloHaul Owner-Operator Load Profit & Deadhead Calculator",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Freight rate and load profit calculator",
+      "operatingSystem": "Any (web browser)",
+      "url": "https://marketer0518-svg.github.io/solohaul/",
+      "description": "Free owner-operator load profit and deadhead calculator: enter a load rate, loaded and deadhead miles, MPG, diesel price and fixed cost to get net profit per load, effective net pay per mile, break-even rate, a walk-away floor and a copy-ready broker counter-offer, with a trucking per diem tax estimator and IFTA mileage tracking.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Owner-operator load profit per load, with deadhead included",
+        "Effective net dollars per mile after empty miles",
+        "Break-even rate and loaded-mile break-even",
+        "Walk-away threshold warning",
+        "Broker counter-offer text with one-click copy",
+        "Trucking per diem tax estimator at the 2026 IRS $80/day special transportation rate",
+        "IFTA mileage and fuel tracking by jurisdiction",
+        "2025 ATRI cost-per-mile benchmarks and current spot rate comparison"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "SoloHaul"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate owner-operator load profit with deadhead miles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take the gross rate, subtract fuel for every mile you run (loaded plus deadhead), maintenance and tires, tolls, the fixed cost of the days the load occupies your truck, and any factoring or broker fee. Divide what is left by total miles. A $2,600 load over 1,000 loaded miles and 120 deadhead miles, at 6.5 MPG and $5.47 diesel with a $205 a day fixed cost, leaves $844 — $0.75 a mile including the deadhead, not the $2.60 per loaded mile the rate confirmation shows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good load profit per mile for an owner-operator in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single number, but there is a floor. ATRI's 2026 update put the average marginal cost of operating a truck at $2.336 a mile in 2025, and the vehicle-only share — fuel, truck and trailer payment, repair and maintenance, insurance, permits, tires and tolls — at about $1.31 a mile before the driver is paid anything. Contracted owner-operator rates averaged $2.08 a mile. Treat the all-in rate you are quoted against that: on the week ending December 4, 2026, DAT reported dry van spot at $3.23 a mile all-in. If the rate is under your own vehicle cost per mile, no amount of volume fixes it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate the break-even rate on a truckload?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The break-even rate is the gross rate at which the load returns exactly zero for your time: total operating cost — fuel, maintenance and tires, tolls, and the fixed cost of the days it takes — divided by one minus your fee percentage. Below that number you are paying to haul someone's freight. It is a floor, not a target, and it moves with the deadhead: 100 extra empty miles can add $150 or more to the rate you need before the load earns a dollar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I take a load below my target rate per mile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only as a deliberate choice, never by accident. If the rate clears break-even but misses your target, the load still pays the truck and leaves something for you — that is a load to counter, not to refuse. If it is under break-even, the truck loses money on every mile it runs, and covering fixed cost with a losing load only makes the hole deeper. The exception is repositioning: an empty backhaul that puts you near a better market can be worth more than the rate shows, so price it as a move, not as a haul."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I ask a broker for a higher rate without losing the load?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send four things: the load number, your number, one line of math, and a reason to say yes quickly. Example: the load nets $0.75 a mile against your $0.85 target, so you ask $2,750 instead of $2,600. Keep it short, stay on the load, and give the broker a decision that is easy to make today — availability, an on-time record on that lane, or a backhaul. Brokers work on margin and speed; a specific number with a reason moves faster than a complaint about rates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the trucking per diem tax estimator work for 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The IRS special transportation rate is $80 a day for travel in the continental US (Notice 2026-60, for travel from October 1, 2026). It substantiates meals and incidental expenses — it is not cash and not a payment. Under the DOT hours-of-service rule the deduction is 80% of that amount, so $64 for a full day, and a partial day counts at 75% of the rate. You still have to show the time, place and business purpose of each day, so keep a daily log; the deduction goes on Schedule C line 24b."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I track IFTA fuel mileage by state each quarter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If your truck has a gross vehicle weight of 26,000 pounds or more, or three or more axles, and you travel in more than one IFTA jurisdiction, you report fuel use quarterly to your base jurisdiction instead of paying fuel tax state by state. You record miles by jurisdiction every day, keep fuel receipts, and file by the last day of the month after the quarter — November 2, 2026 for the third quarter and February 1, 2027 for the fourth, because the calendar dates fall on a weekend. Oregon, Alaska, Hawaii and the District of Columbia are outside IFTA, and New York, Kentucky and Virginia add surcharges. The $39 pack adds an IFTA fuel mileage tracker that totals miles and gallons by jurisdiction and nets tax owed against tax paid."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this owner-operator load profit calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It runs entirely in your browser with no account, email or payment, and nothing you type is sent anywhere. The optional $39 SoloHaul Owner-Operator Pack adds the 13-sheet workbook — load log, cost per mile, IFTA tracker, per diem and quarterly tax reserve, settlement tracker — plus the quick-start guide, the IFTA and tax checklist and the broker negotiation scripts."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<style>
+  :root{
+    --ink:#14181c;
+    --ink-2:#2b343b;
+    --muted:#5d6971;
+    --line:#dcdfe2;
+    --line-soft:#e9ebed;
+    --paper:#f6f6f3;
+    --card:#ffffff;
+    --asphalt:#14181c;
+    --asphalt-2:#1d242a;
+    --amber:#e2941a;
+    --amber-2:#f7b733;
+    --amber-bg:#fdf3e0;
+    --steel:#37424a;
+    --green:#1d7a4d;
+    --green-bg:#e6f3ec;
+    --red:#b3261e;
+    --red-bg:#fbeae8;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(20,24,28,.05),0 12px 32px -20px rgba(20,24,28,.45);
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Liberation Sans","Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--amber);text-underline-offset:3px}
+  h1,h2,h3{line-height:1.14;letter-spacing:-.02em;margin:0}
+  h2{font-size:clamp(1.45rem,2.5vw,1.95rem)}
+  h3{font-size:1.04rem}
+  p{margin:0}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(246,246,243,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:-.03em;color:var(--ink);text-decoration:none;font-size:1.08rem}
+  .brand svg{width:27px;height:27px;display:block}
+  .brand .sub{font-weight:500;color:var(--muted);font-size:.76rem;letter-spacing:.02em;padding-left:9px;border-left:1px solid var(--line)}
+  nav.top{display:flex;align-items:center;gap:20px;font-size:.88rem}
+  nav.top a{color:var(--ink-2);text-decoration:none}
+  nav.top a:hover{color:var(--amber)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;border-radius:10px;padding:11px 18px;border:1px solid transparent;cursor:pointer;text-decoration:none;transition:transform .12s,background .15s,border-color .15s}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--amber);color:#20160a}
+  .btn-primary:hover{background:var(--amber-2)}
+  .btn-dark{background:var(--asphalt);color:#fff}
+  .btn-dark:hover{background:#000}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+  .btn-ghost:hover{border-color:var(--ink-2)}
+  .btn-sm{padding:8px 14px;font-size:.85rem}
+
+  /* hero */
+  .hero{background:
+      radial-gradient(900px 340px at 8% -40%,#2f3a42 0%,rgba(47,58,66,0) 62%),
+      radial-gradient(680px 300px at 96% 0%,#33291a 0%,rgba(51,41,26,0) 60%),
+      var(--asphalt);
+    color:#fff;padding:42px 0 38px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;
+    background:repeating-linear-gradient(90deg,var(--amber-2) 0 46px,transparent 46px 84px);opacity:.5}
+  .hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-2);font-weight:700;margin-bottom:13px}
+  .hero h1{font-size:clamp(1.95rem,4.4vw,3rem);max-width:20ch;color:#fff}
+  .hero .lede{margin-top:15px;font-size:clamp(1rem,1.6vw,1.18rem);max-width:60ch;color:#c8ced3}
+  .hero .lede b{color:#fff;font-weight:600}
+  .hero .facts{display:flex;flex-wrap:wrap;gap:9px 20px;margin-top:20px;font-size:.84rem;color:#a7b0b7}
+  .hero .facts span{display:inline-flex;align-items:center;gap:7px}
+  .hero .facts svg{width:15px;height:15px;stroke:var(--amber-2);fill:none;stroke-width:2.2}
+
+  /* calculator */
+  main{padding:32px 0 8px}
+  .calc{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:24px;align-items:start}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .panel-head{padding:18px 20px 15px;border-bottom:1px solid var(--line-soft);display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .panel-head h2{font-size:1.12rem}
+  .panel-head .hint{font-size:.78rem;color:var(--muted)}
+  .panel-body{padding:8px 20px 20px}
+  .group{padding:14px 0 4px;border-bottom:1px dashed var(--line-soft)}
+  .group:last-of-type{border-bottom:0}
+  .group-title{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+  .field{display:flex;flex-direction:column;gap:5px;min-width:0}
+  .field label{font-size:.83rem;font-weight:600;color:var(--ink-2)}
+  .field .unit{font-weight:500;color:var(--muted);font-size:.76rem}
+  .input-wrap{display:flex;align-items:center;border:1px solid var(--line);border-radius:9px;background:#fcfcfa;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+  .input-wrap:focus-within{border-color:var(--amber);box-shadow:0 0 0 3px rgba(226,148,26,.15)}
+  .input-wrap .prefix,.input-wrap .suffix{padding:0 10px;color:var(--muted);font-size:.9rem;font-weight:600;background:#f2f2ee;align-self:stretch;display:flex;align-items:center}
+  .input-wrap .prefix{border-right:1px solid var(--line)}
+  .input-wrap .suffix{border-left:1px solid var(--line)}
+  .input-wrap input{border:0;background:transparent;font:inherit;font-weight:700;font-size:1rem;padding:9px 10px;width:100%;min-width:0;color:var(--ink);font-variant-numeric:tabular-nums}
+  .input-wrap input:focus{outline:none}
+  .help{font-size:.74rem;color:var(--muted);line-height:1.4}
+  .linkbtn{background:none;border:0;padding:0;font:inherit;font-size:.75rem;color:var(--amber);cursor:pointer;text-decoration:underline;text-underline-offset:2px;text-align:left}
+
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:.79rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .14s}
+  .chip:hover{border-color:var(--amber)}
+  .chip[aria-pressed="true"]{background:var(--asphalt);color:#fff;border-color:var(--asphalt)}
+
+  details.adv{margin-top:10px;border-top:1px solid var(--line-soft);padding-top:10px}
+  details.adv summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-size:.85rem;font-weight:600;color:var(--ink-2);padding:4px 0}
+  details.adv summary::-webkit-details-marker{display:none}
+  details.adv .chev{transition:transform .2s}
+  details.adv[open] .chev{transform:rotate(180deg)}
+  .adv-body{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;padding:10px 0 2px}
+  .adv-body .field.wide{grid-column:1 / -1}
+
+  /* results */
+  .results{display:flex;flex-direction:column;gap:14px;min-width:0}
+  .verdict{border-radius:var(--radius);padding:15px 17px;display:flex;gap:12px;align-items:flex-start;border:1px solid;background:#fff;box-shadow:var(--shadow)}
+  .verdict .vicon{flex:0 0 34px;height:34px;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:1rem;color:#fff}
+  .verdict .vtxt{min-width:0}
+  .verdict .vhead{font-weight:800;letter-spacing:-.01em;font-size:1.02rem;display:block;margin-bottom:2px}
+  .verdict .vbody{font-size:.86rem;color:var(--ink-2);line-height:1.45}
+  .verdict.good{background:var(--green-bg);border-color:#bfe0cd}
+  .verdict.good .vicon{background:var(--green)}
+  .verdict.neg{background:var(--amber-bg);border-color:#f0d6ab}
+  .verdict.neg .vicon{background:var(--amber)}
+  .verdict.bad{background:var(--red-bg);border-color:#f0c9c5}
+  .verdict.bad .vicon{background:var(--red)}
+  .verdict.good .vhead{color:#14603c}
+  .verdict.neg .vhead{color:#8a5a08}
+  .verdict.bad .vhead{color:#8c1d17}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:17px 18px}
+  .card h3{display:flex;align-items:center;gap:8px;justify-content:space-between}
+  .tag{font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--muted);background:#f1f1ed;border-radius:5px;padding:3px 7px}
+
+  .hero-card{background:linear-gradient(160deg,#1b2126 0%,#14181c 70%);color:#fff;border:0;padding:20px}
+  .hero-card .hc-label{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#9aa4ab;font-weight:700}
+  .hero-card .hc-main{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .hero-card .hc-num{font-size:clamp(2.1rem,5vw,2.7rem);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .hero-card .hc-per{font-size:.9rem;color:#a7b0b7}
+  .hero-card .hc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .hero-card .hc-chip{font-size:.74rem;font-weight:600;color:#d7dde1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px 10px;font-variant-numeric:tabular-nums}
+  .hero-card .hc-note{margin-top:11px;font-size:.82rem;color:#b7c0c6;line-height:1.45}
+
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:11px;padding:12px 13px;box-shadow:0 1px 2px rgba(20,24,28,.04)}
+  .tile .t-label{font-size:.72rem;color:var(--muted);font-weight:600;letter-spacing:.02em}
+  .tile .t-val{font-size:1.24rem;font-weight:800;letter-spacing:-.02em;margin-top:2px;font-variant-numeric:tabular-nums}
+  .tile .t-sub{font-size:.7rem;color:var(--muted);margin-top:1px;line-height:1.3}
+  .tile.hl{border-color:#efd9b3;background:#fffdf7}
+
+  table.break{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:10px}
+  table.break th,table.break td{padding:6px 0;text-align:right;font-weight:500;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
+  table.break th{text-align:left;color:var(--ink-2);font-weight:500}
+  table.break th .muted{color:var(--muted);font-weight:400;font-size:.78rem}
+  table.break tr:last-child th,table.break tr:last-child td{border-bottom:0}
+  table.break tr.sum th,table.break tr.sum td{font-weight:800;color:var(--ink);font-size:.95rem;padding-top:9px}
+  table.break tr.neg td{color:var(--red)}
+  table.break tr.pos td{color:var(--green)}
+
+  .bench{margin-top:12px}
+  .bench-top{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);margin-bottom:6px;gap:6px 14px;flex-wrap:wrap}
+  .bench-bar{position:relative;height:10px;border-radius:6px;background:linear-gradient(90deg,#e9ecee,#d8dde0);overflow:visible}
+  .bench-fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,#c9d0d4,#8e9aa2)}
+  .bench-mk{position:absolute;top:-4px;width:2px;height:18px;background:var(--ink);border-radius:1px}
+  .bench-mk.you{background:var(--amber);width:3px;height:22px;top:-6px}
+  .bench-legend{display:flex;gap:14px;font-size:.74rem;color:var(--ink-2);margin-top:8px;flex-wrap:wrap}
+  .bench-legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}
+
+  .quote-out{background:#fbfbf8;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:8px;padding:12px 13px;font-size:.87rem;line-height:1.5;color:var(--ink-2);white-space:pre-wrap;margin-top:10px;min-height:96px}
+  .quote-actions{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+  .copied{font-size:.78rem;color:var(--green);font-weight:600;opacity:0;transition:opacity .2s}
+  .copied.show{opacity:1}
+  .seg{display:flex;background:#f2f2ee;border-radius:9px;padding:3px;gap:2px}
+  .seg button{flex:1;border:0;background:transparent;border-radius:7px;padding:6px 4px;font:inherit;font-size:.76rem;font-weight:700;color:var(--muted);cursor:pointer}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+
+  .cpmstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:9px;overflow:hidden;margin-top:16px}
+  .cpmstrip .ci{background:#fbfbf8;padding:9px 10px}
+  .cpmstrip .cl{font-size:.66rem;color:var(--muted);font-weight:700;letter-spacing:.02em;line-height:1.25}
+  .cpmstrip .cv{font-size:1rem;font-weight:800;margin-top:2px;font-variant-numeric:tabular-nums}
+  .cpmstrip .ci.tot{background:#fff7e8}
+  .cpmstrip .ci.tot .cv{color:#8a5a08}
+
+  .pdiem{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);border-radius:9px;overflow:hidden;margin-top:10px;border:1px solid var(--line-soft)}
+  .pdiem div{background:#fff;padding:10px 11px}
+  .pdiem .pl{font-size:.68rem;color:var(--muted);font-weight:600}
+  .pdiem .pv{font-size:1.02rem;font-weight:800;margin-top:2px;font-variant-numeric:tabular-nums}
+
+  /* sections */
+  .block{padding:46px 0 6px}
+  .sec-head{max-width:66ch;margin-bottom:20px}
+  .sec-head h2{margin-bottom:8px}
+  .sec-head p{color:var(--muted);font-size:.96rem}
+  .two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+  .prose p{margin-bottom:12px;font-size:.94rem;color:var(--ink-2);line-height:1.62}
+  .prose p b{color:var(--ink)}
+  .formulas{display:flex;flex-direction:column;gap:9px;margin-top:14px}
+  .formula{background:#fff;border:1px solid var(--line);border-left:3px solid var(--asphalt);border-radius:8px;padding:11px 13px}
+  .formula .f-name{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:800}
+  .formula .f-body{font-family:var(--mono);font-size:.84rem;color:var(--ink);margin-top:4px;line-height:1.45;word-break:break-word}
+  .formula .f-note{font-size:.75rem;color:var(--muted);margin-top:4px}
+  table.rates{width:100%;border-collapse:collapse;font-size:.84rem;background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  table.rates th,table.rates td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
+  table.rates th{background:#f2f2ee;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:800}
+  table.rates td:first-child,table.rates th:first-child{text-align:left}
+  table.rates tr:last-child td{border-bottom:0}
+
+  .faq{display:flex;flex-direction:column;gap:9px;max-width:900px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0}
+  .faq summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:700;font-size:.94rem;display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev{flex:0 0 auto;color:var(--muted);font-weight:700;transition:transform .2s}
+  .faq details[open] summary .chev{transform:rotate(45deg)}
+  .faq .a{padding:0 16px 15px;font-size:.89rem;color:var(--ink-2);line-height:1.6;border-top:1px solid var(--line-soft);margin-top:-1px;padding-top:12px}
+  .faq .a b{color:var(--ink)}
+
+  /* pack */
+  .pack{background:linear-gradient(155deg,#1b2126,#101418 65%);color:#fff;border-radius:16px;padding:28px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;margin:16px 0 8px}
+  .pack .kicker{font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;color:var(--amber-2);font-weight:800;margin-bottom:9px}
+  .pack h2{color:#fff;max-width:22ch}
+  .pack p{color:#b9c2c8;margin-top:11px;font-size:.93rem;line-height:1.6}
+  .pack ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:9px}
+  .pack li{display:flex;gap:9px;font-size:.87rem;color:#c9d1d6;line-height:1.5}
+  .pack li svg{flex:0 0 17px;width:17px;height:17px;margin-top:3px;stroke:var(--amber-2);fill:none;stroke-width:2.4}
+  .pack li b{color:#fff}
+  .buy-box{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px;align-self:start}
+  .buy-box .price{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+  .buy-box .now{font-size:2.1rem;font-weight:800;letter-spacing:-.03em}
+  .buy-box .was{font-size:.95rem;color:#8f9aa1;text-decoration:line-through}
+  .buy-box .once{font-size:.78rem;color:#9aa4ab}
+  .buy-box .compare{font-size:.82rem;color:#b9c2c8;margin:10px 0 14px}
+  .buy-box .btn{width:100%}
+  .buy-box .fine{font-size:.72rem;color:#8f9aa1;margin-top:9px;line-height:1.45;text-align:center}
+
+  footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 34px;font-size:.8rem;color:var(--muted)}
+  footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  footer b{color:var(--ink)}
+  footer p+p{margin-top:6px}
+  .disclaimer{background:#fff;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:8px;padding:11px 13px;font-size:.78rem;color:var(--ink-2);line-height:1.5;margin-top:14px}
+  .disclaimer b{color:var(--ink)}
+
+  @media (max-width:900px){
+    .calc{grid-template-columns:1fr}
+    .two{grid-template-columns:1fr}
+    .pack{grid-template-columns:1fr}
+    nav.top{display:none}
+    .tiles{grid-template-columns:1fr 1fr}
+    .pdiem{grid-template-columns:1fr 1fr}
+    .cpmstrip{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 15px}
+    .hero{padding:30px 0 30px}
+    .grid2,.adv-body{grid-template-columns:1fr}
+    .tiles{grid-template-columns:1fr}
+    .brand .sub{display:none}
+    .card,.panel-body{padding-left:15px;padding-right:15px}
+    .pack{padding:20px}
+    footer .cols{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="SoloHaul home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#14181c"/><path d="M5 21h15v-8H9l-4 4v4z" fill="none" stroke="#f0a01e" stroke-width="2" stroke-linejoin="round"/><path d="M20 13h4l3 4v4h-7" fill="none" stroke="#f0a01e" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="22.5" r="2.2" fill="#f0a01e"/><circle cx="23" cy="22.5" r="2.2" fill="#f0a01e"/></svg>
+      SoloHaul<span class="sub">owner-operator numbers</span>
+    </a>
+    <nav class="top">
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#pack-cta">The $39 pack</a>
+      <a class="btn btn-dark btn-sm" href="#calc">Run a load</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h9V9H7l-3 3v5zM13 9h4l3 3v5h-7" fill="none" stroke="#f7b733" stroke-width="2"/></svg>
+      Free tool · no account
+    </span>
+    <h1>Owner-operator load profit &amp; deadhead calculator</h1>
+    <p class="lede">That load pays $2,600 — <b>what does it pay you?</b> Deadhead, fuel, tires, the truck payment for the days it eats, and the factor's cut all come out before you see a dollar. <b>Enter the load and see your real net, your floor, and the exact number to send the broker.</b></p>
+    <div class="facts">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Net profit per load</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Effective $/mile with deadhead</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Break-even &amp; walk-away floor</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Trucking per diem estimator</span>
+    </div>
+  </div>
+</section>
+
+<main id="calc">
+  <div class="wrap">
+    <div class="calc">
+
+      <!-- ---------- INPUTS ---------- -->
+      <form class="panel" id="calcForm" autocomplete="off" onsubmit="return false">
+        <div class="panel-head">
+          <h2>The load</h2>
+          <span class="hint">Updates as you type</span>
+        </div>
+        <div class="panel-body">
+
+          <div class="group">
+            <div class="group-title">Rate and miles</div>
+            <div class="grid2">
+              <div class="field">
+                <label for="rate">Gross load rate</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="rate" type="number" value="2600" min="0" max="50000" step="10" inputmode="numeric">
+                </div>
+                <span class="help">What the rate confirmation pays, all-in with fuel surcharge.</span>
+              </div>
+              <div class="field">
+                <label for="loaded">Loaded miles</label>
+                <div class="input-wrap has-suffix">
+                  <input id="loaded" type="number" value="1000" min="1" max="5000" step="1" inputmode="numeric">
+                  <span class="suffix">mi</span>
+                </div>
+                <span class="help">Billed miles on the rate con.</span>
+              </div>
+              <div class="field">
+                <label for="dead">Deadhead miles</label>
+                <div class="input-wrap has-suffix">
+                  <input id="dead" type="number" value="120" min="0" max="3000" step="1" inputmode="numeric">
+                  <span class="suffix">mi</span>
+                </div>
+                <span class="help">Empty miles to the shipper. They burn fuel and pay nothing.</span>
+              </div>
+              <div class="field">
+                <label for="days">Days on the load</label>
+                <div class="input-wrap has-suffix">
+                  <input id="days" type="number" value="2" min="0.5" max="14" step="0.5" inputmode="decimal">
+                  <span class="suffix">days</span>
+                </div>
+                <span class="help">Fixed cost and per diem both run on this.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="group">
+            <div class="group-title">Fuel and road</div>
+            <div class="grid2">
+              <div class="field">
+                <label for="mpg">Fuel economy</label>
+                <div class="input-wrap has-suffix">
+                  <input id="mpg" type="number" value="6.5" min="2" max="15" step="0.1" inputmode="decimal">
+                  <span class="suffix">MPG</span>
+                </div>
+                <span class="help">Use your last 30 days, not the sticker.</span>
+              </div>
+              <div class="field">
+                <label for="diesel">Diesel price</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="diesel" type="number" value="5.47" min="1" max="15" step="0.01" inputmode="decimal">
+                </div>
+                <span class="help">EIA US average, week of Nov 30, 2026: $5.474.</span>
+              </div>
+              <div class="field">
+                <label for="other">Tolls &amp; other trip cost</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="other" type="number" value="60" min="0" max="5000" step="5" inputmode="numeric">
+                </div>
+                <span class="help">Tolls, lumper, scale, parking on this run.</span>
+              </div>
+              <div class="field">
+                <label for="maint">Maintenance &amp; tires reserve</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="maint" type="number" value="0.26" min="0" max="2" step="0.01" inputmode="decimal">
+                </div>
+                <span class="help">Per mile. ATRI 2025: repairs $0.215 + tires $0.050.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="group">
+            <div class="group-title">Your truck's cost</div>
+            <div class="grid2">
+              <div class="field">
+                <label for="fixed">Fixed cost per day</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="fixed" type="number" value="205" min="0" max="3000" step="5" inputmode="numeric">
+                </div>
+                <span class="help">Payment, insurance, permits, parking, ELD ÷ working days.</span>
+              </div>
+              <div class="field">
+                <label for="fee">Broker / factoring fee</label>
+                <div class="input-wrap has-suffix">
+                  <input id="fee" type="number" value="2" min="0" max="15" step="0.1" inputmode="decimal">
+                  <span class="suffix">%</span>
+                </div>
+                <span class="help">Taken off the top. 0 if you bill direct and don't factor.</span>
+              </div>
+              <div class="field">
+                <label for="target">Target net per mile</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="target" type="number" value="0.85" min="0" max="5" step="0.05" inputmode="decimal">
+                </div>
+                <span class="help">What you want left per mile for the truck and your time.</span>
+              </div>
+              <div class="field">
+                <label for="tax">Tax set-aside</label>
+                <div class="input-wrap has-suffix">
+                  <input id="tax" type="number" value="25" min="0" max="50" step="1" inputmode="numeric">
+                  <span class="suffix">%</span>
+                </div>
+                <span class="help">Of profit. 25% default: SE tax 15.3% + income tax.</span>
+              </div>
+            </div>
+          </div>
+
+          <details class="adv">
+            <summary>
+              Broker name, lane and per diem
+              <svg class="chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+            </summary>
+            <div class="adv-body">
+              <div class="field">
+                <label for="broker">Broker</label>
+                <input id="broker" type="text" placeholder="Optional" class="textin">
+              </div>
+              <div class="field">
+                <label for="loadno">Load / rate con #</label>
+                <input id="loadno" type="text" placeholder="Optional" class="textin">
+              </div>
+              <div class="field wide">
+                <label for="lane">Lane</label>
+                <input id="lane" type="text" placeholder="e.g. Columbus, OH → Dallas, TX" class="textin">
+              </div>
+              <div class="field">
+                <label for="pdrate">Per diem rate</label>
+                <div class="input-wrap has-prefix">
+                  <span class="prefix">$</span>
+                  <input id="pdrate" type="number" value="80" min="0" max="200" step="1" inputmode="numeric">
+                </div>
+                <span class="help">Special transportation rate, CONUS. $80 in 2026.</span>
+              </div>
+              <div class="field">
+                <label for="pddays">Per diem days</label>
+                <div class="input-wrap has-suffix">
+                  <input id="pddays" type="number" value="2" min="0" max="14" step="0.5" inputmode="decimal">
+                  <span class="suffix">days</span>
+                </div>
+                <span class="help">Away-from-home nights. Partial days count at 75%.</span>
+              </div>
+              <div class="field wide">
+                <label>Compare against a national benchmark</label>
+                <div class="seg" id="equipSeg" role="group" aria-label="Equipment type">
+                  <button type="button" data-eq="van" aria-pressed="true">Dry van</button>
+                  <button type="button" data-eq="reefer" aria-pressed="false">Reefer</button>
+                  <button type="button" data-eq="flat" aria-pressed="false">Flatbed</button>
+                </div>
+                <span class="help">DAT national spot, week ending Dec 4, 2026. Benchmark only — your lane is not the national average.</span>
+              </div>
+            </div>
+          </details>
+
+          <div class="cpmstrip">
+            <div class="ci"><div class="cl">Fuel / mi</div><div class="cv" id="s-fuel">$0.84</div></div>
+            <div class="ci"><div class="cl">Tires &amp; repair / mi</div><div class="cv" id="s-maint">$0.26</div></div>
+            <div class="ci"><div class="cl">Fixed / mi</div><div class="cv" id="s-fixed">$0.37</div></div>
+            <div class="ci tot"><div class="cl">All-in cost / mi</div><div class="cv" id="s-cpm">$1.52</div></div>
+          </div>
+          <p class="help" style="margin-top:8px">Your truck's cost per mile, built from this load's own numbers — the number a rate has to beat before it pays you anything.</p>
+
+        </div>
+      </form>
+
+      <!-- ---------- RESULTS ---------- -->
+      <div class="results" aria-live="polite">
+
+        <div class="verdict neg" id="verdict">
+          <div class="vicon" id="vIcon">!</div>
+          <div class="vtxt">
+            <span class="vhead" id="vHead">Negotiate this one</span>
+            <span class="vbody" id="vBody">The load clears your costs but misses your target.</span>
+          </div>
+        </div>
+
+        <div class="card hero-card">
+          <div class="hc-label">Net profit on this load</div>
+          <div class="hc-main">
+            <span class="hc-num" id="r-net">$844</span>
+            <span class="hc-per">before tax</span>
+          </div>
+          <div class="hc-chips">
+            <span class="hc-chip" id="r-pm">$0.75 / mile all-in</span>
+            <span class="hc-chip" id="r-perday">$422 / day</span>
+            <span class="hc-chip" id="r-loadedpm">$2.60 / loaded mile</span>
+          </div>
+          <p class="hc-note" id="r-sentence"></p>
+        </div>
+
+        <div class="tiles">
+          <div class="tile">
+            <div class="t-label">Break-even rate</div>
+            <div class="t-val" id="r-be">$1,740</div>
+            <div class="t-sub" id="r-bepm">$1.74 / loaded mile</div>
+          </div>
+          <div class="tile hl">
+            <div class="t-label">Ask for</div>
+            <div class="t-val" id="r-ask">$2,710</div>
+            <div class="t-sub" id="r-askpm">your target, grossed up</div>
+          </div>
+          <div class="tile">
+            <div class="t-label">Your cost per mile</div>
+            <div class="t-val" id="r-cpm">$1.52</div>
+            <div class="t-sub">fuel, tires, fixed, tolls</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Where the money goes <span class="tag">live</span></h3>
+          <table class="break">
+            <tbody>
+              <tr><th>Gross rate</th><td id="r-gross">$2,600</td></tr>
+              <tr class="neg"><th>Fees taken from the rate <span class="muted" id="r-feenote">(2%)</span></th><td id="r-fees">−$52</td></tr>
+              <tr><th>Fuel <span class="muted" id="r-fuelnote">(172 gal × $5.47)</span></th><td id="r-fuel">−$943</td></tr>
+              <tr><th>Maintenance &amp; tires <span class="muted" id="r-maintnote">($0.26 × 1,120 mi)</span></th><td id="r-maint">−$291</td></tr>
+              <tr><th>Tolls &amp; other</th><td id="r-other">−$60</td></tr>
+              <tr><th>Fixed cost <span class="muted" id="r-fixednote">($205 × 2 days)</span></th><td id="r-fixed">−$410</td></tr>
+              <tr class="sum"><th>Net before tax</th><td id="r-net2">$844</td></tr>
+              <tr><th>Tax set-aside <span class="muted" id="r-taxnote">(25%)</span></th><td id="r-taxcell">−$211</td></tr>
+              <tr class="sum"><th>Keep after tax</th><td id="r-keep">$633</td></tr>
+            </tbody>
+          </table>
+
+          <div class="bench">
+            <div class="bench-top">
+              <span>Your all-in rate per loaded mile</span>
+              <span id="r-benchlabel">National dry van spot: $3.23</span>
+            </div>
+            <div class="bench-bar" id="benchBar">
+              <span class="bench-fill" id="benchFill"></span>
+              <span class="bench-mk" id="benchMk" style="left:60%"></span>
+              <span class="bench-mk you" id="benchYou" style="left:50%"></span>
+            </div>
+            <div class="bench-legend">
+              <span><i style="background:#8e9aa2"></i><span id="r-benchlegend">National spot $3.23</span></span>
+              <span><i style="background:#e2941a"></i>Your rate <span id="r-youlegend" class="mono">$2.60</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Send this to the broker</h3>
+          <div class="quote-out" id="quoteText"></div>
+          <div class="quote-actions">
+            <button class="btn btn-primary btn-sm" id="copyBtn" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+              Copy message
+            </button>
+            <span class="copied" id="copied">Copied — paste it into the load board message or a text.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Trucking per diem tax estimator <span class="tag">tax only</span></h3>
+          <div class="pdiem">
+            <div><div class="pl">Substantiated</div><div class="pv" id="r-pdsub">$160</div></div>
+            <div><div class="pl">Deductible (80%)</div><div class="pv" id="r-pdded">$128</div></div>
+            <div><div class="pl">Est. tax saved</div><div class="pv" id="r-pdsave">$32</div></div>
+            <div><div class="pl">Full day / partial</div><div class="pv" id="r-pdrate">$64 / $48</div></div>
+          </div>
+          <p class="help" style="margin-top:9px">The $80 special transportation rate substantiates meals; the DOT hours-of-service rule makes 80% deductible ($64 a full day, $48 on a partial day at 75%). It never appears in your settlement — it lowers the tax you owe, and only if the days are logged.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- HOW ---------- -->
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How the math works</h2>
+        <p>Three numbers decide a load, and all three are computed in this page — no server, nothing collected. The rate is only the first line of the story.</p>
+      </div>
+      <div class="two">
+        <div class="prose">
+          <p><b>1. Cost per mile is your floor, not a goal.</b> Fuel for every mile you turn — loaded and empty — plus a maintenance and tire reserve, plus the fixed cost of the days the truck is tied up. ATRI's 2026 update put the average marginal cost of running a truck at <b>$2.336 a mile</b> in 2025, and even stripped of driver pay the vehicle alone costs about <b>$1.31 a mile</b>. A rate under that number is not a thin margin; it is a loss with a schedule.</p>
+          <p><b>2. Deadhead is the quiet killer.</b> The rate confirmation pays loaded miles. Your truck burns 120 empty miles to get there, and those miles take fuel, tires, time and a day of fixed cost. Divide by total miles and the $2.60 per loaded mile becomes something else entirely.</p>
+          <p><b>3. The walk-away floor is a fact; the target is a choice.</b> Break-even is where the load returns zero for your time. The target is what you decided your truck and your hours are worth per mile. Between the two sits the counter-offer: a load worth negotiating, not refusing.</p>
+          <div class="formulas">
+            <div class="formula">
+              <div class="f-name">Break-even rate (walk-away floor)</div>
+              <div class="f-body">(fuel + maintenance + tolls + fixed × days) ÷ (1 − fee %)</div>
+              <div class="f-note">At this gross rate the load earns you $0. Below it, every mile costs you money.</div>
+            </div>
+            <div class="formula">
+              <div class="f-name">Rate to ask for</div>
+              <div class="f-body">(cost + target $/mi × total miles) ÷ (1 − fee %)</div>
+              <div class="f-note">The number that leaves your target in the truck after every cost.</div>
+            </div>
+            <div class="formula">
+              <div class="f-name">Effective net per mile</div>
+              <div class="f-body">(gross − fees − fuel − maintenance − tolls − fixed) ÷ (loaded + deadhead)</div>
+              <div class="f-note">The only per-mile figure that includes the empty miles.</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <table class="rates">
+            <thead>
+              <tr><th>2025 cost per mile (ATRI)</th><th>$ / mi</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Fuel</td><td>$0.482</td></tr>
+              <tr><td>Truck &amp; trailer payment</td><td>$0.404</td></tr>
+              <tr><td>Repair &amp; maintenance</td><td>$0.215</td></tr>
+              <tr><td>Insurance</td><td>$0.106</td></tr>
+              <tr><td>Tires</td><td>$0.050</td></tr>
+              <tr><td>Tolls</td><td>$0.043</td></tr>
+              <tr><td>Permits &amp; licenses</td><td>$0.008</td></tr>
+              <tr><td><b>Vehicle total, no driver pay</b></td><td><b>$1.308</b></td></tr>
+              <tr><td><b>All-in with driver wages &amp; benefits</b></td><td><b>$2.336</b></td></tr>
+            </tbody>
+          </table>
+          <div class="prose" style="margin-top:12px">
+            <p style="font-size:.82rem;color:var(--muted);line-height:1.55">Source: ATRI, <i>An Analysis of the Operational Costs of Trucking: 2026 Update</i> (July 2026), 2025 data. Contracted owner-operator rates averaged <b>$2.08 a mile</b> in 2025 against a truckload marginal cost of <b>$2.21</b> — that gap is why the rate on the board matters more than the miles on it.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <b>Not tax, legal or IFTA advice.</b> This is a bookkeeping and decision tool. IFTA is a state fuel-tax reporting program filed quarterly through your base jurisdiction — this calculator uses one diesel price and one rate and does not prepare an IFTA return, and nothing here is official tax, legal or accounting advice. Per diem figures use the IRS special transportation rate for the continental US and the 80% DOT hours-of-service limit; confirm your own eligibility with a CPA.
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- FAQ ---------- -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Questions owner-operators actually ask</h2>
+        <p>Short answers, with the number you can take to a broker.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>How do I calculate owner-operator load profit with deadhead miles?<span class="chev">+</span></summary>
+          <div class="a">Take the gross rate, subtract fuel for every mile you run (loaded plus deadhead), maintenance and tires, tolls, the fixed cost of the days the load occupies your truck, and any factoring or broker fee. Divide what is left by total miles. A <b>$2,600 load over 1,000 loaded miles and 120 deadhead miles</b>, at 6.5 MPG and $5.47 diesel with a $205 a day fixed cost, leaves <b>$844 — $0.75 a mile</b> including the deadhead, not the $2.60 per loaded mile the rate confirmation shows.</div>
+        </details>
+        <details>
+          <summary>What is a good load profit per mile for an owner-operator in 2026?<span class="chev">+</span></summary>
+          <div class="a">There is no single number, but there is a floor. ATRI's 2026 update put the average marginal cost of operating a truck at <b>$2.336 a mile</b> in 2025, and the vehicle-only share — fuel, truck and trailer payment, repair and maintenance, insurance, permits, tires and tolls — at about <b>$1.31 a mile</b> before the driver is paid anything. Contracted owner-operator rates averaged <b>$2.08 a mile</b>. Treat the all-in rate you are quoted against that: on the week ending December 4, 2026, DAT reported dry van spot at <b>$3.23 a mile all-in</b>. If the rate is under your own vehicle cost per mile, no amount of volume fixes it.</div>
+        </details>
+        <details>
+          <summary>How do I calculate the break-even rate on a truckload?<span class="chev">+</span></summary>
+          <div class="a">The break-even rate is the gross rate at which the load returns exactly zero for your time: total operating cost — fuel, maintenance and tires, tolls, and the fixed cost of the days it takes — divided by one minus your fee percentage. Below that number you are paying to haul someone's freight. It is a floor, not a target, and it moves with the deadhead: <b>100 extra empty miles can add $150 or more</b> to the rate you need before the load earns a dollar.</div>
+        </details>
+        <details>
+          <summary>Should I take a load below my target rate per mile?<span class="chev">+</span></summary>
+          <div class="a">Only as a deliberate choice, never by accident. If the rate clears break-even but misses your target, the load still pays the truck and leaves something for you — that is a load to counter, not to refuse. If it is under break-even, the truck loses money on every mile it runs, and covering fixed cost with a losing load only makes the hole deeper. The exception is repositioning: an empty backhaul that puts you near a better market can be worth more than the rate shows, so price it as a move, not as a haul.</div>
+        </details>
+        <details>
+          <summary>How do I ask a broker for a higher rate without losing the load?<span class="chev">+</span></summary>
+          <div class="a">Send four things: the load number, your number, one line of math, and a reason to say yes quickly. Example: the load nets <b>$0.75 a mile</b> against your $0.85 target, so you ask <b>$2,750</b> instead of $2,600. Keep it short, stay on the load, and give the broker a decision that is easy to make today — availability, an on-time record on that lane, or a backhaul. Brokers work on margin and speed; a specific number with a reason moves faster than a complaint about rates.</div>
+        </details>
+        <details>
+          <summary>How does the trucking per diem tax estimator work for 2026?<span class="chev">+</span></summary>
+          <div class="a">The IRS special transportation rate is <b>$80 a day</b> for travel in the continental US (Notice 2026-60, for travel from October 1, 2026). It substantiates meals and incidental expenses — it is not cash and not a payment. Under the DOT hours-of-service rule the deduction is <b>80% of that amount, so $64 for a full day</b>, and a partial day counts at 75% of the rate. You still have to show the time, place and business purpose of each day, so keep a daily log; the deduction goes on Schedule C line 24b.</div>
+        </details>
+        <details>
+          <summary>How do I track IFTA fuel mileage by state each quarter?<span class="chev">+</span></summary>
+          <div class="a">If your truck has a gross vehicle weight of 26,000 pounds or more, or three or more axles, and you travel in more than one IFTA jurisdiction, you report fuel use quarterly to your base jurisdiction instead of paying fuel tax state by state. You record miles by jurisdiction every day, keep fuel receipts, and file by the last day of the month after the quarter — <b>November 2, 2026</b> for the third quarter and <b>February 1, 2027</b> for the fourth, because the calendar dates fall on a weekend. Oregon, Alaska, Hawaii and the District of Columbia are outside IFTA, and New York, Kentucky and Virginia add surcharges. The $39 pack adds an IFTA fuel mileage tracker that totals miles and gallons by jurisdiction and nets tax owed against tax paid.</div>
+        </details>
+        <details>
+          <summary>Is this owner-operator load profit calculator free?<span class="chev">+</span></summary>
+          <div class="a">Yes. It runs entirely in your browser with no account, email or payment, and nothing you type is sent anywhere. The optional <a href="#pack-cta">$39 SoloHaul Owner-Operator Pack</a> adds the 13-sheet workbook — load log, cost per mile, IFTA tracker, per diem and quarterly tax reserve, settlement tracker — plus the quick-start guide, the IFTA and tax checklist and the broker negotiation scripts.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- PACK ---------- -->
+  <div class="wrap">
+    <section class="pack" id="pack-cta">
+      <div>
+        <div class="kicker">The SoloHaul Owner-Operator Pack · 2026</div>
+        <h2>One load is a decision. A year of them is a system.</h2>
+        <p>This page prices the load in front of you. The pack keeps the books behind it — every load, every settlement, every gallon by state and every dollar you owe in April — in a file you own and can hand to a CPA.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>13-sheet workbook</b> (Excel &amp; Google Sheets): load log, cost per mile and break-even, IFTA quarterly mileage and fuel tracker, per diem and quarterly tax reserve, fixed and variable cost ledger, truck P&amp;L, detention and TONU log, invoice and settlement tracker.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Three PDF guides</b>: quick start and CPM break-even, the IFTA and per diem quarterly checklist, and the broker rate, detention and TONU scripts.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Covers both directions</b>: carrier settlements where you hire the truck out, and brokered loads you run yourself — plus the 2026 reference tables with every source and date.</span></li>
+        </ul>
+      </div>
+      <div class="buy-box">
+        <div class="price">
+          <span class="now">$39</span>
+          <span class="was">$588/yr</span>
+          <span class="once">once, yours forever</span>
+        </div>
+        <p class="compare">No subscription. Trucking software runs <b>$49 a month or more</b> — <b>$588 a year</b>, every year, for a spreadsheet you rent.</p>
+        <a class="btn btn-primary" id="buyBtn" href="#" data-pending aria-describedby="buyFine">Get the pack — $39</a>
+        <p class="fine" id="buyFine">Instant download · Excel + 3 PDFs · 30-day refund<br>Gumroad checkout link is set at launch.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <p><b>SoloHaul</b> — numbers for one-truck operations.</p>
+      <p>Estimates only. Rates, fuel and costs vary by lane, equipment and month; this is not tax, legal, IFTA or accounting advice.</p>
+    </div>
+    <div>
+      <p><a href="#how">How the math works</a> · <a href="#faq">FAQ</a> · <a href="#pack-cta">Owner-Operator Pack</a></p>
+      <p>© 2026 SoloHaul. Runs locally in your browser; your numbers are never uploaded.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .textin{font:inherit;font-weight:600;font-size:.94rem;background:#fcfcfa;border:1px solid var(--line);border-radius:9px;padding:9px 11px;width:100%}
+  .textin:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(226,148,26,.15)}
+</style>
+
+<script>
+(function () {
+  "use strict";
+
+  var BENCH = {
+    van:    { label: "dry van", allin: 3.23, linehaul: 2.49 },
+    reefer: { label: "reefer",  allin: 3.69, linehaul: 2.88 },
+    flat:   { label: "flatbed", allin: 3.60, linehaul: 2.71 }
+  };
+  var BENCH_DATE = "week ending Dec 4, 2026";
+
+  var $ = function (id) { return document.getElementById(id); };
+  var money = function (n, cents) {
+    if (!isFinite(n)) n = 0;
+    var d = cents ? 2 : 0;
+    return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  };
+  var money0 = function (n) { return money(Math.round(n), false); };
+  var num = function (el, fallback, lo, hi) {
+    var v = parseFloat(el.value);
+    if (!isFinite(v)) v = fallback;
+    if (typeof lo === "number" && v < lo) v = lo;
+    if (typeof hi === "number" && v > hi) v = hi;
+    return v;
+  };
+  var round5 = function (n) { return Math.round(n / 5) * 5; };
+  var ceil5 = function (n) { return Math.ceil(n / 5) * 5; };
+
+  var els = {
+    rate: $("rate"), loaded: $("loaded"), dead: $("dead"), days: $("days"),
+    mpg: $("mpg"), diesel: $("diesel"), other: $("other"), maint: $("maint"),
+    fixed: $("fixed"), fee: $("fee"), target: $("target"), tax: $("tax"),
+    broker: $("broker"), loadno: $("loadno"), lane: $("lane"),
+    pdrate: $("pdrate"), pddays: $("pddays")
+  };
+  var equip = "van";
+  var state = null;
+
+  function compute() {
+    var rate = num(els.rate, 2600, 0, 50000);
+    var loaded = num(els.loaded, 1000, 1, 5000);
+    var dead = num(els.dead, 120, 0, 3000);
+    var days = num(els.days, 2, 0.5, 14);
+    var mpg = num(els.mpg, 6.5, 2, 15);
+    var diesel = num(els.diesel, 5.47, 1, 15);
+    var other = num(els.other, 60, 0, 5000);
+    var maintMi = num(els.maint, 0.26, 0, 2);
+    var fixedDay = num(els.fixed, 205, 0, 3000);
+    var feePct = num(els.fee, 2, 0, 15);
+    var targetMi = num(els.target, 0.85, 0, 5);
+    var taxPct = num(els.tax, 25, 0, 50);
+    var pdRate = num(els.pdrate, 80, 0, 200);
+    var pdDays = num(els.pddays, days, 0, 14);
+
+    var totalMi = loaded + dead;
+    var gallons = mpg > 0 ? totalMi / mpg : 0;
+    var fuel = gallons * diesel;
+    var maint = maintMi * totalMi;
+    var fees = rate * (feePct / 100);
+    var netRevenue = rate - fees;
+    var fixedCost = fixedDay * days;
+    var opCost = fuel + maint + other + fixedCost;
+    var net = netRevenue - opCost;
+    var netPerMi = totalMi > 0 ? net / totalMi : 0;
+    var cpm = totalMi > 0 ? opCost / totalMi : 0;
+    var keepRate = 1 - feePct / 100;
+    var breakEven = keepRate > 0.01 ? opCost / keepRate : opCost;
+    var targetRate = keepRate > 0.01 ? (opCost + targetMi * totalMi) / keepRate : opCost + targetMi * totalMi;
+    var taxRes = Math.max(0, net) * (taxPct / 100);
+    var keep = net - taxRes;
+    var loadedPm = loaded > 0 ? rate / loaded : 0;
+    var pdSub = pdDays * pdRate;
+    var pdDed = pdSub * 0.8;
+    var pdSave = pdDed * (taxPct / 100);
+    var perDay = days > 0 ? net / days : 0;
+
+    return {
+      rate: rate, loaded: loaded, dead: dead, days: days, mpg: mpg, diesel: diesel,
+      other: other, maintMi: maintMi, fixedDay: fixedDay, feePct: feePct,
+      targetMi: targetMi, taxPct: taxPct, pdRate: pdRate, pdDays: pdDays,
+      totalMi: totalMi, gallons: gallons, fuel: fuel, maint: maint, fees: fees,
+      netRevenue: netRevenue, fixedCost: fixedCost, opCost: opCost, net: net,
+      netPerMi: netPerMi, cpm: cpm, breakEven: breakEven, targetRate: targetRate,
+      taxRes: taxRes, keep: keep, loadedPm: loadedPm, pdSub: pdSub, pdDed: pdDed,
+      pdSave: pdSave, perDay: perDay
+    };
+  }
+
+  function verdictOf(s) {
+    if (s.rate + 0.5 >= s.targetRate) return "good";
+    if (s.rate + 0.5 >= s.breakEven) return "neg";
+    return "bad";
+  }
+
+  function pad(n) { return String(n).padStart(2, "0"); }
+
+  function quoteText(s, v) {
+    var b = (els.broker.value || "").trim();
+    var ln = (els.loadno.value || "").trim();
+    var lane = (els.lane.value || "").trim();
+    var hello = b ? "Hi " + b + " team," : "Hi,";
+    var ref = ln ? " on load #" + ln : "";
+    var laneTxt = lane ? " (" + lane + ")" : "";
+    var ask = ceil5(s.targetRate);
+    var mi = s.totalMi.toLocaleString("en-US");
+    var per = s.dead + " deadhead";
+    var math = money(s.netPerMi, true) + "/mi after " + money(s.fuel, true) + " of fuel, " +
+      money(s.maint, true) + " maintenance/tires, tolls and " + money(s.fixedCost, true) +
+      " of fixed cost over " + mi + " miles";
+
+    if (v === "good") {
+      return hello + "\n\nI can cover" + ref + laneTxt + " at " + money0(s.rate) + ". " +
+        "One ask before I book it: please confirm 2 hours free time at both stops, " +
+        "$65/hr detention after that, and $200 TONU on the rate con — that is my only hold-up.\n\n" +
+        "Truck is empty and I can be at the shipper on time. Send the rate con and I will sign it.\n\n" +
+        "Thanks,\n[your name] · [MC #]";
+    }
+    if (v === "neg") {
+      return hello + "\n\nBefore I commit the truck to" + ref + laneTxt + ": can you do " + money0(ask) + "?\n\n" +
+        "At " + money0(s.rate) + " it works out to " + math + ". My floor to run it is " +
+        money0(s.breakEven) + " (that is $0 for the truck and 2 days of my time), and " +
+        money0(s.targetRate) + " is what keeps the truck paid and me whole. " + money0(ask) + " gets us there.\n\n" +
+        "If the shipper's rate is fixed, I can still cover it at " + money0(s.rate) + " if you can add " +
+        money0(Math.max(50, ceil5(ask - s.rate))) + " as a fuel or stop-pay line, or give me the backhaul out of the same area.\n\n" +
+        "I can be loaded today and I run this lane clean. Let me know either way so I can release the truck.\n\n" +
+        "Thanks,\n[your name] · [MC #]";
+    }
+    return hello + "\n\nThanks for the offer" + ref + laneTxt + ", but I have to pass at " + money0(s.rate) + ".\n\n" +
+      "The load runs " + mi + " miles with " + per + ". Fuel alone is " + money(s.fuel, true) + ", plus " +
+      money(s.maint, true) + " maintenance/tires, tolls and " + money(s.fixedCost, true) + " of fixed cost for " +
+      (s.days % 1 === 0 ? s.days : s.days.toFixed(1)) + " day" + (s.days === 1 ? "" : "s") + ". Break-even is " +
+      money0(s.breakEven) + " — I would be paying to haul it.\n\n" +
+      "If the rate moves to " + money0(ceil5(s.breakEven)) + " or better, call me and I will take it today. " +
+      "Otherwise keep me on the list for freight out of this area.\n\n" +
+      "Thanks,\n[your name] · [MC #]";
+  }
+
+  function render() {
+    var s = compute();
+    state = s;
+    var v = verdictOf(s);
+    var b = BENCH[equip];
+
+    // verdict
+    var vEl = $("verdict"), icon = $("vIcon"), head = $("vHead"), body = $("vBody");
+    vEl.className = "verdict " + v;
+    if (v === "good") {
+      icon.textContent = "\u2713";
+      head.textContent = "Book it — and lock the terms";
+      body.textContent = "This load clears your target: " + money(s.netPerMi, true) + " a mile against " +
+        money(s.targetMi, true) + ". Confirm detention, TONU and free time on the rate con before you sign.";
+    } else if (v === "neg") {
+      icon.textContent = "!";
+      head.textContent = "Counter it — the rate leaves " + money(Math.max(0, s.targetRate - s.rate)) + " on the table";
+      body.textContent = "At " + money(s.netPerMi, true) + " a mile it pays the truck but misses your " +
+        money(s.targetMi, true) + " target. Break-even is " + money0(s.breakEven) + "; ask for " +
+        money0(ceil5(s.targetRate)) + " and hold there.";
+    } else {
+      icon.textContent = "\u2715";
+      head.textContent = "Do not take this load";
+      body.textContent = "At " + money(s.rate) + " it loses " + money(Math.abs(s.net)) + " on " +
+        s.totalMi.toLocaleString("en-US") + " miles — you would be paying to haul it. Walk-away floor is " +
+        money0(s.breakEven) + ".";
+    }
+
+    // hero numbers
+    $("r-net").textContent = (s.net < 0 ? "−" : "") + money0(Math.abs(s.net));
+    $("r-pm").textContent = (s.netPerMi < 0 ? "−" : "") + money(Math.abs(s.netPerMi), true) + " / mile all-in";
+    $("r-perday").textContent = money0(s.perDay) + " / day";
+    $("r-loadedpm").textContent = money(s.loadedPm, true) + " / loaded mile";
+
+    var gap = s.netPerMi - s.targetMi;
+    $("r-sentence").textContent =
+      "On " + s.totalMi.toLocaleString("en-US") + " miles (" + s.loaded.toLocaleString("en-US") + " loaded, " +
+      s.dead.toLocaleString("en-US") + " deadhead) you keep " + money(s.netPerMi, true) + " a mile — " +
+      (gap >= 0 ? money(gap, true) + " above" : money(Math.abs(gap), true) + " below") +
+      " your " + money(s.targetMi, true) + " target, and " + money0(s.keep) + " after the " +
+      s.taxPct + "% you set aside for tax.";
+
+    $("r-be").textContent = money0(s.breakEven);
+    $("r-bepm").textContent = money(s.loaded > 0 ? s.breakEven / s.loaded : 0, true) + " / loaded mile";
+    $("r-ask").textContent = money0(ceil5(s.targetRate));
+    $("r-askpm").textContent = money(s.loaded > 0 ? ceil5(s.targetRate) / s.loaded : 0, true) + " / loaded mile";
+    $("r-cpm").textContent = money(s.cpm, true);
+    $("r-cpm").nextElementSibling.textContent = "all-in, both directions";
+
+    // waterfall
+    $("r-gross").textContent = money0(s.rate);
+    $("r-feenote").textContent = "(" + s.feePct + "%)";
+    $("r-fees").textContent = "−" + money0(s.fees);
+    $("r-fuelnote").textContent = "(" + Math.round(s.gallons).toLocaleString("en-US") + " gal × $" + s.diesel.toFixed(2) + ")";
+    $("r-fuel").textContent = "−" + money0(s.fuel);
+    $("r-maintnote").textContent = "($" + s.maintMi.toFixed(2) + " × " + s.totalMi.toLocaleString("en-US") + " mi)";
+    $("r-maint").textContent = "−" + money0(s.maint);
+    $("r-other").textContent = "−" + money0(s.other);
+    $("r-fixednote").textContent = "($" + money0(s.fixedDay) + " × " + (s.days % 1 === 0 ? s.days : s.days.toFixed(1)) + " days)";
+    $("r-fixed").textContent = "−" + money0(s.fixedCost);
+    $("r-net2").textContent = (s.net < 0 ? "−" : "") + money0(Math.abs(s.net));
+    $("r-taxnote").textContent = "(" + s.taxPct + "%)";
+    $("r-taxcell").textContent = "−" + money0(s.taxRes);
+    $("r-keep").textContent = (s.keep < 0 ? "−" : "") + money0(Math.abs(s.keep));
+
+    // benchmark
+    var maxPm = Math.max(b.allin * 1.45, s.loadedPm * 1.15, 4.6);
+    var fillPos = Math.min(100, (s.loadedPm / maxPm) * 100);
+    var mkPos = Math.min(100, (b.allin / maxPm) * 100);
+    $("benchFill").style.width = fillPos.toFixed(1) + "%";
+    $("benchMk").style.left = mkPos.toFixed(1) + "%";
+    $("benchYou").style.left = fillPos.toFixed(1) + "%";
+    $("r-benchlabel").textContent = "National " + b.label + " spot: " + money(b.allin, true);
+    $("r-benchlegend").textContent = "National " + b.label + " " + money(b.allin, true) + " all-in (" + BENCH_DATE + ")";
+    $("r-youlegend").textContent = money(s.loadedPm, true);
+
+    // per diem
+    $("r-pdsub").textContent = money0(s.pdSub);
+    $("r-pdded").textContent = money0(s.pdDed);
+    $("r-pdsave").textContent = money0(s.pdSave);
+    $("r-pdrate").textContent = money0(s.pdRate * 0.8) + " / " + money0(s.pdRate * 0.75 * 0.8);
+
+    // cost per mile build-up
+    $("s-fuel").textContent = money(s.totalMi > 0 ? s.fuel / s.totalMi : 0, true);
+    $("s-maint").textContent = money(s.totalMi > 0 ? s.maint / s.totalMi : 0, true);
+    $("s-fixed").textContent = money(s.totalMi > 0 ? (s.fixedCost + s.other) / s.totalMi : 0, true);
+    $("s-cpm").textContent = money(s.cpm, true);
+
+    $("quoteText").textContent = quoteText(s, v);
+  }
+
+  ["rate", "loaded", "dead", "days", "mpg", "diesel", "other", "maint", "fixed", "fee", "target", "tax", "pdrate", "pddays"].forEach(function (k) {
+    els[k].addEventListener("input", render);
+    els[k].addEventListener("change", render);
+  });
+  ["broker", "loadno", "lane"].forEach(function (k) {
+    els[k].addEventListener("input", render);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#equipSeg button"), function (btn) {
+    btn.addEventListener("click", function () {
+      equip = btn.getAttribute("data-eq");
+      Array.prototype.forEach.call(document.querySelectorAll("#equipSeg button"), function (o) {
+        o.setAttribute("aria-pressed", o === btn ? "true" : "false");
+      });
+      render();
+    });
+  });
+
+  // keep per diem days following days-on-load until the driver edits it
+  var pdTouched = false;
+  els.pddays.addEventListener("input", function () { pdTouched = true; });
+  els.days.addEventListener("input", function () {
+    if (!pdTouched) els.pddays.value = els.days.value;
+    render();
+  });
+
+  $("copyBtn").addEventListener("click", function () {
+    var text = $("quoteText").textContent;
+    var done = function () {
+      var n = $("copied");
+      n.classList.add("show");
+      window.setTimeout(function () { n.classList.remove("show"); }, 2400);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { legacyCopy(text, done); });
+    } else {
+      legacyCopy(text, done);
+    }
+  });
+
+  function legacyCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      done();
+    } catch (err) {
+      var r = document.createRange();
+      r.selectNodeContents($("quoteText"));
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(r);
+    }
+  }
+
+  $("buyBtn").addEventListener("click", function (e) {
+    if (this.getAttribute("href") === "#") {
+      e.preventDefault();
+      $("buyFine").textContent = "Checkout opens at launch — the pack files are finished and the button is one link away.";
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
