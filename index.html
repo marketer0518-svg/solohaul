@@ -1044,7 +1044,7 @@
     $("r-maintnote").textContent = "($" + s.maintMi.toFixed(2) + " × " + s.totalMi.toLocaleString("en-US") + " mi)";
     $("r-maint").textContent = "−" + money0(s.maint);
     $("r-other").textContent = "−" + money0(s.other);
-    $("r-fixednote").textContent = "($" + money0(s.fixedDay) + " × " + (s.days % 1 === 0 ? s.days : s.days.toFixed(1)) + " days)";
+    $("r-fixednote").textContent = "(" + money0(s.fixedDay) + " × " + (s.days % 1 === 0 ? s.days : s.days.toFixed(1)) + " days)";
     $("r-fixed").textContent = "−" + money0(s.fixedCost);
     $("r-net2").textContent = (s.net < 0 ? "−" : "") + money0(Math.abs(s.net));
     $("r-taxnote").textContent = "(" + s.taxPct + "%)";
